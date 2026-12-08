@@ -312,7 +312,9 @@ def parse_salary(text):
     for m in re.finditer(r"(?:€|eur)\s?(\d{2,3})(?:[.,\s]?(\d{3}))?\s?(k)?|(\d{2,3})(?:[.,\s]?(\d{3}))?\s?(k)?\s?(?:€|eur)", text, re.I):
         g = m.groups()
         num, thou, k = (g[0], g[1], g[2]) if g[0] else (g[3], g[4], g[5])
-        v = int(num) * 1000 if (k or not thou) else int(num + thou)
+        if not (k or thou):
+            continue  # "€200" alone is not a salary
+        v = int(num) * 1000 if k else int(num + thou)
         if 30000 <= v <= 400000:
             vals.append(v)
     return max(vals) if vals else None
