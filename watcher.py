@@ -1,4 +1,4 @@
-"""Job watcher: finds new Berlin / EU-remote data jobs fast and sends them to Telegram.
+"""Job watcher: finds new Berlin / EU-remote data jobs fast and sends them to the ntfy phone app (or Telegram).
 
 Sources: LinkedIn (guest search, last 2 hours), company career pages via their public
 job-board APIs (Greenhouse, Ashby, Lever, SmartRecruiters, Personio, Recruitee) and Arbeitnow.
@@ -6,7 +6,7 @@ job-board APIs (Greenhouse, Ashby, Lever, SmartRecruiters, Personio, Recruitee) 
 Run:  python watcher.py            normal run (sends new matches)
       python watcher.py --discover re-check which job board each company uses
       python watcher.py --dry-run  print instead of sending
-Env:  TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+Env:  NTFY_TOPIC (ntfy app) and/or TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID
 """
 import csv, html, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -348,14 +348,27 @@ def keep(j):
 
 
 # ---------------------------------------------------------------- telegram
-def send(text):
+def send(text, url=None, title="New job"):
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if DRY or not tok:
+    topic = os.environ.get("NTFY_TOPIC")
+    if DRY or not (tok or topic):
         print("\n" + text)
         return
-    data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
-                                   "disable_web_page_preview": "true"}).encode()
-    urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20)
+    if topic:  # ntfy phone app: plain text, tap opens the job
+        plain = re.sub(r"<[^>]+>", "", html.unescape(text))
+        plain = "\n".join(l for l in plain.splitlines() if not l.startswith("Apply ("))
+        headers = {"Title": title.encode("utf-8").decode("latin-1", "ignore"), "Tags": "briefcase"}
+        if url:
+            headers["Click"] = url
+        try:
+            urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{topic}", data=plain.encode(),
+                                                          headers=headers), timeout=20)
+        except Exception as e:
+            print("ntfy error", e)
+    if tok:
+        data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
+                                       "disable_web_page_preview": "true"}).encode()
+        urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20)
     time.sleep(0.5)
 
 
@@ -441,10 +454,10 @@ def main():
              f"Sources that answered: " + ", ".join(f"{k} {v}" for k, v in stats.items()) +
              f"\n\nTop {min(10, len(new))} current matches:")
         for j in new[:10]:
-            send(fmt(j))
+            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
     else:
         for j in new[:25]:
-            send(fmt(j))
+            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
         if len(new) > 25:
             send(f"…and {len(new) - 25} more lower-scored matches (see jobs.csv in the repo).")
 
