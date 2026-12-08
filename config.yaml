@@ -52,6 +52,18 @@ location_ok: berlin|potsdam|remote.*(germany|deutschland|europe|eu\b|emea|cet)|(
 salary_min_eur: 75000
 salary_target_eur: 100000
 
+# Role priority: first match wins; earlier = higher. Points added to the score.
+role_priority:
+  - {pattern: "lead analytics engineer|analytics engineer.{0,15}lead|(staff|principal) analytics engineer", points: 40}
+  - {pattern: "senior analytics engineer|sr\\.? analytics engineer", points: 36}
+  - {pattern: "(senior|sr\\.?|lead|staff) data engineer", points: 32}
+  - {pattern: "analytics engineer", points: 28}
+  - {pattern: "data engineer", points: 24}
+  - {pattern: ".", points: 0}
+
+# Primary skills the job's main stack should have. Jobs mentioning none of these drop down.
+primary_skills: [sql, dbt, data model, dimensional model, data warehouse, bigquery, databricks, snowflake, redshift, looker, airflow, elt, etl]
+
 # Ranking. Weights: strong = already good at it, learn = wants to grow into it.
 skills:
   strong: [sql, dbt, bigquery, databricks, spark sql, redshift, looker, lookml, tableau,

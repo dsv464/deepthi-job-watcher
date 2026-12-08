@@ -324,12 +324,17 @@ def score(j):
     text = (j["title"] + " " + j["desc"]).lower()
     hit = lambda words: [w for w in words if re.search(r"\b" + re.escape(w), text)]
     s = {k: hit(CFG["skills"][k]) for k in ("strong", "used", "learn")}
-    pts = 3 * len(s["strong"]) + 1.5 * len(s["used"]) + 2 * len(s["learn"])
+    pts = 3 * len(s["strong"]) + 1.5 * len(s["used"]) + 1 * len(s["learn"])
     t = j["title"].lower()
-    if "analytics engineer" in t: pts += 8
-    if re.search(r"\b(ai|llm|genai|ml)\b", t): pts += 6
-    if "data engineer" in t: pts += 5
-    if re.search(r"senior|staff|lead|principal", t): pts += 3
+    for r in CFG["role_priority"]:
+        if re.search(r["pattern"], t):
+            pts += r["points"]
+            break
+    if j["desc"]:
+        core = hit(CFG["primary_skills"])
+        pts += 2 * len(core)
+        if not core:
+            pts -= 15  # main stack doesn't match her skills
     german = bool(GERMAN.search(j["desc"]))
     if german: pts -= 10
     sal = parse_salary(j["salary_text"]) or parse_salary(j["desc"])
