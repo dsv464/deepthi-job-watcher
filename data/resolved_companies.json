@@ -1,0 +1,206 @@
+{
+ "N26": {
+  "ats": "greenhouse",
+  "slug": "n26"
+ },
+ "Trade Republic": {
+  "ats": "greenhouse",
+  "slug": "traderepublicbank"
+ },
+ "Scalable Capital": null,
+ "Raisin": {
+  "ats": "greenhouse",
+  "slug": "raisin"
+ },
+ "Solaris": {
+  "ats": "greenhouse",
+  "slug": "solarisbank"
+ },
+ "Upvest": {
+  "ats": "ashby",
+  "slug": "upvest"
+ },
+ "Taxfix": null,
+ "Pliant": {
+  "ats": "ashby",
+  "slug": "pliant"
+ },
+ "Billie": {
+  "ats": "ashby",
+  "slug": "billie"
+ },
+ "Mambu": null,
+ "SumUp": {
+  "ats": "greenhouse",
+  "slug": "sumup"
+ },
+ "Qonto": {
+  "ats": "ashby",
+  "slug": "qonto"
+ },
+ "Moss": {
+  "ats": "ashby",
+  "slug": "moss"
+ },
+ "HelloFresh": {
+  "ats": "greenhouse",
+  "slug": "hellofresh"
+ },
+ "Delivery Hero": {
+  "ats": "smartrecruiters",
+  "slug": "deliveryhero"
+ },
+ "Zalando": null,
+ "GetYourGuide": {
+  "ats": "ashby",
+  "slug": "getyourguide"
+ },
+ "Contentful": {
+  "ats": "greenhouse",
+  "slug": "contentful"
+ },
+ "Personio": {
+  "ats": "personio",
+  "slug": "personio"
+ },
+ "Celonis": {
+  "ats": "greenhouse",
+  "slug": "celonis"
+ },
+ "DeepL": {
+  "ats": "ashby",
+  "slug": "deepl"
+ },
+ "Parloa": {
+  "ats": "ashby",
+  "slug": "parloa"
+ },
+ "Helsing": {
+  "ats": "greenhouse",
+  "slug": "helsing"
+ },
+ "Black Forest Labs": {
+  "ats": "ashby",
+  "slug": "black-forest-labs"
+ },
+ "Aleph Alpha": {
+  "ats": "ashby",
+  "slug": "alephalpha"
+ },
+ "Langfuse": null,
+ "n8n": {
+  "ats": "ashby",
+  "slug": "n8n"
+ },
+ "Babbel": {
+  "ats": "ashby",
+  "slug": "babbel"
+ },
+ "SoundCloud": null,
+ "Ecosia": null,
+ "Choco": null,
+ "Grover": {
+  "ats": "greenhouse",
+  "slug": "grover"
+ },
+ "Enpal": {
+  "ats": "ashby",
+  "slug": "enpal"
+ },
+ "1KOMMA5": null,
+ "Sennder": null,
+ "Forto": {
+  "ats": "ashby",
+  "slug": "forto"
+ },
+ "Flix": {
+  "ats": "greenhouse",
+  "slug": "flix"
+ },
+ "Auto1": {
+  "ats": "greenhouse",
+  "slug": "AUTO1Group"
+ },
+ "Adjust": {
+  "ats": "recruitee",
+  "slug": "adjust"
+ },
+ "Doctolib": {
+  "ats": "ashby",
+  "slug": "doctolib"
+ },
+ "Wolt": {
+  "ats": "greenhouse",
+  "slug": "wolt"
+ },
+ "Bolt": null,
+ "Tourlane": {
+  "ats": "ashby",
+  "slug": "tourlane"
+ },
+ "Thermondo": {
+  "ats": "personio",
+  "slug": "thermondo"
+ },
+ "Klarna": null,
+ "Spotify": {
+  "ats": "lever",
+  "slug": "spotify"
+ },
+ "Miro": {
+  "ats": "ashby",
+  "slug": "miro"
+ },
+ "Pitch": null,
+ "Ada Health": {
+  "ats": "personio",
+  "slug": "ada"
+ },
+ "Clue": null,
+ "Wefox": null,
+ "Clark": {
+  "ats": "ashby",
+  "slug": "clark"
+ },
+ "Agicap": {
+  "ats": "lever",
+  "slug": "agicap"
+ },
+ "Tier Dott": null,
+ "Trivago": {
+  "ats": "greenhouse",
+  "slug": "trivago"
+ },
+ "Hims Hers Zava": null,
+ "Statista": {
+  "ats": "ashby",
+  "slug": "statista"
+ },
+ "Lilium": null,
+ "Quantum Systems": null,
+ "Kraken": null,
+ "dbt Labs": null,
+ "Databricks": {
+  "ats": "greenhouse",
+  "slug": "databricks"
+ },
+ "Snowflake": {
+  "ats": "ashby",
+  "slug": "snowflake"
+ },
+ "Monte Carlo": {
+  "ats": "ashby",
+  "slug": "montecarlodata"
+ },
+ "Hugging Face": null,
+ "Mistral AI": null,
+ "ElevenLabs": {
+  "ats": "ashby",
+  "slug": "elevenlabs"
+ },
+ "Cognigy": null,
+ "Tracebit Zeotap": {
+  "ats": "recruitee",
+  "slug": "zeotap"
+ }
+}

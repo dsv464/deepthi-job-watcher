@@ -1,0 +1,40 @@
+{
+ "at": "2026-12-08T20:45+00:00",
+ "sources": {
+  "company pages": 4744,
+  "arbeitnow": 600,
+  "linkedin": 50,
+  "stepstone": 0,
+  "stepstone_errors": 10,
+  "indeed": 0,
+  "indeed_errors": 10,
+  "xing": 0,
+  "berlinstartupjobs": 24
+ },
+ "companies_not_found": [
+  "Scalable Capital",
+  "Taxfix",
+  "Mambu",
+  "Zalando",
+  "Langfuse",
+  "SoundCloud",
+  "Ecosia",
+  "Choco",
+  "1KOMMA5",
+  "Sennder",
+  "Bolt",
+  "Klarna",
+  "Pitch",
+  "Clue",
+  "Wefox",
+  "Tier Dott",
+  "Hims Hers Zava",
+  "Lilium",
+  "Quantum Systems",
+  "Kraken",
+  "dbt Labs",
+  "Hugging Face",
+  "Mistral AI",
+  "Cognigy"
+ ]
+}
