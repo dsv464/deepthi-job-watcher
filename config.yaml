@@ -1,0 +1,138 @@
+# Deepthi's job watcher settings. Edit freely; the next run picks up changes.
+
+# Jobs are sent only if the title matches one of these (case-insensitive regex).
+title_include:
+  - analytics engineer
+  - data engineer
+  - data analyst
+  - (ai|ml|machine learning|llm|genai) engineer
+  - ai data
+  - analytics (lead|manager)
+  - head of (data|analytics)
+  - data (platform|architect|lead|manager)
+  - (bi|business intelligence) (engineer|developer|lead)
+  - product analyst
+  - analytics
+
+title_exclude:
+  - intern\b|internship|praktik|werkstudent|working student|trainee|junior|apprentice|thesis
+  - sales|recruit|account executive|customer success
+
+exclude_companies:
+  - omio   # current employer
+
+# LinkedIn searches (each runs every time, for jobs posted in the last 2 hours)
+linkedin:
+  keywords:
+    - analytics engineer
+    - data engineer
+    - AI engineer data
+    - data analyst
+    - dbt
+  locations:
+    - {location: "Berlin, Germany"}
+    - {location: "Potsdam, Germany"}
+    - {location: "Germany", remote: true}
+    - {location: "European Union", remote: true}
+
+# Job portals searched with the same keywords, for Berlin + Potsdam (best effort: some portals
+# block automated checks; the watcher reports which ones answered).
+portals:
+  locations: [Berlin, Potsdam]
+  stepstone: true
+  indeed: true
+  xing: true
+  berlinstartupjobs: true
+
+# Location filter for company career pages: Berlin or Potsdam office, or remote in Germany/EU
+location_ok: berlin|potsdam|remote.*(germany|deutschland|europe|eu\b|emea|cet)|(germany|deutschland|europe|emea).*remote|^remote$|anywhere
+
+# Salary: drop a job only when it states a salary and the top of the range is below this.
+# Jobs with no salary listed are still sent (marked "salary not listed").
+salary_min_eur: 75000
+salary_target_eur: 100000
+
+# Ranking. Weights: strong = already good at it, learn = wants to grow into it.
+skills:
+  strong: [sql, dbt, bigquery, databricks, spark sql, redshift, looker, lookml, tableau,
+           monte carlo, dimensional model, data model, kimball, star schema, oracle,
+           statsig, experimentation, snowplow, finance, revenue, pricing, funnel, data quality]
+  used:   [python, airflow, snowflake, data mesh, git]
+  learn:  [llm, rag, genai, generative ai, embedding, vector, agent, mcp, langchain,
+           openai, anthropic, prompt, pyspark, kafka, terraform, docker, ci/cd, streaming]
+
+german_required: fließend deutsch|flie(ss|ß)endes deutsch|german \(?(c1|c2|fluent|native)|fluent (in )?german|deutschkenntnisse|verhandlungssicher|business.fluent german|german is (a )?must
+
+# Company career pages, checked directly. "slugs" are guesses for the company's job-board name;
+# the watcher tries Greenhouse, Ashby, Lever, SmartRecruiters, Personio and Recruitee for each
+# and remembers the one that works (see resolved_companies.json).
+companies:
+  - {name: N26, slugs: [n26]}
+  - {name: Trade Republic, slugs: [traderepublic, traderepublicbank, trade-republic]}
+  - {name: Scalable Capital, slugs: [scalablecapital, scalable-capital, scalable]}
+  - {name: Raisin, slugs: [raisin, raisingmbh]}
+  - {name: Solaris, slugs: [solaris, solarisbank, solarisgroup]}
+  - {name: Upvest, slugs: [upvest]}
+  - {name: Taxfix, slugs: [taxfix]}
+  - {name: Pliant, slugs: [pliant, getpliant]}
+  - {name: Billie, slugs: [billie, billiegmbh]}
+  - {name: Mambu, slugs: [mambu]}
+  - {name: SumUp, slugs: [sumup]}
+  - {name: Qonto, slugs: [qonto]}
+  - {name: Moss, slugs: [moss, getmoss]}
+  - {name: HelloFresh, slugs: [hellofresh]}
+  - {name: Delivery Hero, slugs: [deliveryhero, DeliveryHero]}
+  - {name: Zalando, slugs: [zalando]}
+  - {name: GetYourGuide, slugs: [getyourguide]}
+  - {name: Contentful, slugs: [contentful]}
+  - {name: Personio, slugs: [personio]}
+  - {name: Celonis, slugs: [celonis]}
+  - {name: DeepL, slugs: [deepl]}
+  - {name: Parloa, slugs: [parloa]}
+  - {name: Helsing, slugs: [helsing]}
+  - {name: Black Forest Labs, slugs: [blackforestlabs, black-forest-labs]}
+  - {name: Aleph Alpha, slugs: [alephalpha, aleph-alpha]}
+  - {name: Langfuse, slugs: [langfuse]}
+  - {name: n8n, slugs: [n8n]}
+  - {name: Babbel, slugs: [babbel]}
+  - {name: SoundCloud, slugs: [soundcloud]}
+  - {name: Ecosia, slugs: [ecosia]}
+  - {name: Choco, slugs: [choco]}
+  - {name: Grover, slugs: [grover]}
+  - {name: Enpal, slugs: [enpal]}
+  - {name: 1KOMMA5, slugs: [1komma5, einskomma5grad]}
+  - {name: Sennder, slugs: [sennder]}
+  - {name: Forto, slugs: [forto]}
+  - {name: Flix, slugs: [flix, flixbus, FlixBus]}
+  - {name: Auto1, slugs: [auto1, AUTO1Group, auto1group]}
+  - {name: Adjust, slugs: [adjust, adjustgmbh]}
+  - {name: Doctolib, slugs: [doctolib]}
+  - {name: Wolt, slugs: [wolt]}
+  - {name: Bolt, slugs: [bolt]}
+  - {name: Tourlane, slugs: [tourlane]}
+  - {name: Thermondo, slugs: [thermondo]}
+  - {name: Klarna, slugs: [klarna]}
+  - {name: Spotify, slugs: [spotify]}
+  - {name: Miro, slugs: [miro, realtimeboard]}
+  - {name: Pitch, slugs: [pitch]}
+  - {name: Ada Health, slugs: [adahealth, ada]}
+  - {name: Clue, slugs: [clue, helloclue]}
+  - {name: Wefox, slugs: [wefox]}
+  - {name: Clark, slugs: [clark]}
+  - {name: Agicap, slugs: [agicap]}
+  - {name: Tier Dott, slugs: [tier, dott, ridedott]}
+  - {name: Trivago, slugs: [trivago]}
+  - {name: Hims Hers Zava, slugs: [zava]}
+  - {name: Statista, slugs: [statista]}
+  - {name: Lilium, slugs: [lilium]}
+  - {name: Quantum Systems, slugs: [quantumsystems, quantum-systems]}
+  - {name: Kraken, slugs: [kraken, krakenflex]}
+  - {name: dbt Labs, slugs: [dbtlabsinc, dbtlabs]}
+  - {name: Databricks, slugs: [databricks]}
+  - {name: Snowflake, slugs: [snowflake]}
+  - {name: Monte Carlo, slugs: [montecarlodata]}
+  - {name: Hugging Face, slugs: [huggingface]}
+  - {name: Mistral AI, slugs: [mistral]}
+  - {name: ElevenLabs, slugs: [elevenlabs]}
+  - {name: Cognigy, slugs: [cognigy]}
+  - {name: Tracebit Zeotap, slugs: [zeotap]}

@@ -1,0 +1,8 @@
+# Job watcher
+
+Checks LinkedIn (jobs posted in the last 2 hours), ~70 company career pages, StepStone, Indeed, XING, Berlin Startup Jobs and Arbeitnow every 30 minutes,
+ranks new Berlin, Potsdam and remote data and AI roles against Deepthi's skills, and sends them to Telegram.
+
+- Edit `config.yaml` to change roles, companies, skills or the salary floor (€75k).
+- `data/jobs.csv` keeps every match; a daily Claude task uses it to add company notes, interview process and salary ranges.
+- Run it now: Actions tab → job-watch → Run workflow.
