@@ -1,39 +1,39 @@
-found_at,score,company,title,location,salary_max_eur,german,strong,learn,source,url
-2026-12-08T20:45+00:00,48,Moss,Applied AI Engineer,Warsaw remote / Berlin / London / Munich,220000,False,sql;bigquery;data model;experimentation;finance,llm;rag;vector;agent,ashby,https://jobs.ashbyhq.com/moss/a4cd2807-aabc-4dfb-9256-0b3736582efe
-2026-12-08T20:45+00:00,42,Statista,Analytics Engineer - Data Platform (m/f/d),Hamburg or Berlin remote,,False,sql;dbt;bigquery;redshift;dimensional model,agent;kafka;ci/cd;streaming,ashby,https://jobs.ashbyhq.com/statista/759ae11e-eb39-470a-a774-3b9c84d2d7a1
-2026-12-08T20:45+00:00,33,SumUp,Data Platform Engineer (Mid-Level),"Berlin, Germany",200000,False,sql;dbt;finance,agent;kafka;terraform;docker,greenhouse,https://sumup.com/careers/positions/8364212002?gh_jid=8364212002
-2026-12-08T20:45+00:00,33,GetYourGuide,"Data Engineering Manager, Finance",Berlin remote,,False,sql;dbt;databricks;looker;data model,agent;prompt,ashby,https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5
-2026-12-08T20:45+00:00,31,GetYourGuide,"Senior Data Engineer, Growth Data Engineering",Berlin remote,,False,sql;dbt;looker;tableau;data model,llm,ashby,https://jobs.ashbyhq.com/GetYourGuide/c9d4a88a-9c92-4a7b-9f13-d8e91875c427
-2026-12-08T20:45+00:00,28,MAIA,Lead AI Engineer (m/w/d) – Remote,Berlin remote,100000,False,,llm;rag;genai;embedding,arbeitnow,https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925
-2026-12-08T20:45+00:00,27,Solaris,Head of Data & Analytics,Berlin,130000,False,sql;databricks;redshift;data model;finance,,greenhouse,https://job-boards.greenhouse.io/solarisbank/jobs/8957892002
-2026-12-08T20:45+00:00,26,SumUp,Senior Machine Learning Engineer - Platform Team,"Berlin, Germany",200000,False,experimentation;finance,kafka;terraform;docker;streaming,greenhouse,https://sumup.com/careers/positions/8712443002?gh_jid=8712443002
-2026-12-08T20:45+00:00,24,Qonto,Senior AI Engineer,"Paris, France remote / Berlin, Germany / Milan, Italy / Madrid, Spain / Barcelona, Spain",,False,experimentation;finance,llm;agent;prompt,ashby,https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0
-2026-12-08T20:45+00:00,24,Flix,Data Platform Engineer (m/f/d),Berlin,,False,sql;dbt;pricing,pyspark;kafka;terraform;ci/cd,greenhouse,https://flix.careers/job/8690650002?gh_jid=8690650002
-2026-12-08T20:45+00:00,24,Qorelo,AI Engineer – RAG and Retrieval (m/f/d),Berlin,,False,experimentation,llm;rag;embedding;vector,arbeitnow,https://www.arbeitnow.com/jobs/companies/qorelo/ai-engineer-rag-and-retrieval-berlin-1107
-2026-12-08T20:45+00:00,23,Statista,Data Engineer - Data Platform & Ontology (m/f/d),Hamburg or Berlin remote,,False,sql;dbt,terraform;ci/cd;streaming,ashby,https://jobs.ashbyhq.com/statista/c105dbda-f665-41ac-b991-1f153cf55fc0
-2026-12-08T20:45+00:00,22,Solaris,Senior AI Engineer (f/m/d),Berlin,100000,False,finance,genai;terraform,greenhouse,https://job-boards.greenhouse.io/solarisbank/jobs/8419465002
-2026-12-08T20:45+00:00,20,Statista,Data Engineer (m/f/d),Hamburg or Berlin remote,,False,sql;data model,llm;agent;docker,ashby,https://jobs.ashbyhq.com/statista/fa9658a6-2ff8-4d50-a228-6ac2ffead4a3
-2026-12-08T20:45+00:00,18,Doctolib,Senior to Senior Staff AI Engineer - Python (x/f/m),Berlin remote,,False,,llm;agent;langchain;ci/cd,ashby,https://jobs.ashbyhq.com/doctolib/65c5b8bb-18dc-46d4-878a-8890eb2d877a
-2026-12-08T20:45+00:00,18,Doctolib,Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m),Berlin remote,,False,,llm;rag;agent;prompt,ashby,https://jobs.ashbyhq.com/doctolib/4f59e9cf-6d3c-41df-93ed-f3f461dcb475
-2026-12-08T20:45+00:00,18,Doctolib,Principal AI Engineer (x/f/m),Berlin remote,,False,,llm;rag;agent;prompt,ashby,https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c
-2026-12-08T20:45+00:00,16,Helsing,Staff AI Research Engineer - ML Engineering,Berlin; London; Munich,,False,,generative ai;agent;streaming,greenhouse,https://helsing.ai/jobs/4778869101?gh_jid=4778869101
-2026-12-08T20:45+00:00,14,Qonto,Senior Marketing Data Analyst,"Paris, France remote / Berlin, Germany / Milan, Italy / Madrid, Spain / Barcelona, Spain",,False,sql;tableau;finance,,ashby,https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9
-2026-12-08T20:45+00:00,14,Statista,Senior Data Platform Engineer (m/f/d),Hamburg or Berlin remote,,False,,agent;mcp;kafka;terraform,ashby,https://jobs.ashbyhq.com/statista/a8b60835-9fee-498a-8461-d13bfb6d42db
-2026-12-08T20:45+00:00,8,WP Engine,Senior Data Engineer,Poland remote,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500018638
-2026-12-08T20:45+00:00,8,Haystack,Senior Data Engineer,Estonia remote,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499033874
-2026-12-08T20:45+00:00,6,Trade Republic,Data Platform Engineer,Berlin,,False,dbt,,greenhouse,https://traderepublic.com/en-de/about?jobId=6318622003&gh_jid=6318622003
-2026-12-08T20:45+00:00,6,Raisin,People Analytics Manager (m/f/d),"Berlin, Berlin, Germany",,False,looker;data model,,greenhouse,https://job-boards.eu.greenhouse.io/raisin/jobs/4964227101
-2026-12-08T20:45+00:00,6,QuTwo,"ML Engineer, Model Compression","Stockholm, Stockholm County, Sweden remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4496923667
-2026-12-08T20:45+00:00,6,QuTwo,AI Engineer,"Stockholm, Stockholm County, Sweden remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4499032758
-2026-12-08T20:45+00:00,6,LANIAKEA solutions,Applied ML Engineer,Berlin,,False,,,berlinstartupjobs,https://berlinstartupjobs.com/engineering/applied-ml-engineer-laniakea-solutions/
-2026-12-08T20:45+00:00,5,Amazon,"Data Engineer I, EU AMXL BIT","Munich, Bavaria, Germany remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4500045248
-2026-12-08T20:45+00:00,5,Haystack,Data Engineer,Estonia remote,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499035911
-2026-12-08T20:45+00:00,4,Helsing,Deployed AI Engineer,Berlin; London; Munich; Paris,,True,sql,generative ai;streaming,greenhouse,https://helsing.ai/jobs/4516967101?gh_jid=4516967101
-2026-12-08T20:45+00:00,4,Enpal,Web Analytics & Marketing Technology Lead (w/m/d),Berlin,,True,sql;bigquery;funnel,,ashby,https://jobs.ashbyhq.com/enpal/3ff3820b-f049-4784-a855-a38f6928e48d
-2026-12-08T20:45+00:00,3,Delivery Hero,"Senior / Staff Product Analyst - (Logistics, Service)","Berlin, de",,False,,,smartrecruiters,https://jobs.smartrecruiters.com/deliveryhero/744000165694349
-2026-12-08T20:45+00:00,3,Personio,Senior Lead - Product & Engineering Analytics (d/f/m),Berlin,,False,,,personio,https://personio.jobs.personio.de/job/2919744
-2026-12-08T20:45+00:00,3,Grafton Recruitment,Senior Data Analytics Specialist - Commercial & Digitalisierung (gn) P1105,"Bonn, North Rhine-Westphalia, Germany remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4497470552
-2026-12-08T20:45+00:00,0,Delivery Hero,Head of Data Protection,"Berlin, de",,False,,,smartrecruiters,https://jobs.smartrecruiters.com/deliveryhero/744000166016024
-2026-12-08T20:45+00:00,0,Aylo,Technical Data Analyst - Data Warehouse Services,"Nicosia, Nicosia, Cyprus remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4447058248
-2026-12-08T20:45+00:00,0,SafeAD,Machine Learning Engineer,"Karlsruhe, Baden-Württemberg, Germany remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4500047708
-2026-12-08T20:45+00:00,0,Group IASO,DATA ANALYST,"Marousi, Attiki, Greece remote",,False,,,linkedin,https://www.linkedin.com/jobs/view/4497472727
+found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,learn,source,url
+2026-12-08T20:45+00:00,48,Moss,Applied AI Engineer,Warsaw remote / Berlin / London / Munich,220000,,False,sql;bigquery;data model;experimentation;finance,llm;rag;vector;agent,ashby,https://jobs.ashbyhq.com/moss/a4cd2807-aabc-4dfb-9256-0b3736582efe
+2026-12-08T20:45+00:00,42,Statista,Analytics Engineer - Data Platform (m/f/d),Hamburg or Berlin remote,,,False,sql;dbt;bigquery;redshift;dimensional model,agent;kafka;ci/cd;streaming,ashby,https://jobs.ashbyhq.com/statista/759ae11e-eb39-470a-a774-3b9c84d2d7a1
+2026-12-08T20:45+00:00,33,SumUp,Data Platform Engineer (Mid-Level),"Berlin, Germany",200000,,False,sql;dbt;finance,agent;kafka;terraform;docker,greenhouse,https://sumup.com/careers/positions/8364212002?gh_jid=8364212002
+2026-12-08T20:45+00:00,33,GetYourGuide,"Data Engineering Manager, Finance",Berlin remote,,,False,sql;dbt;databricks;looker;data model,agent;prompt,ashby,https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5
+2026-12-08T20:45+00:00,31,GetYourGuide,"Senior Data Engineer, Growth Data Engineering",Berlin remote,,,False,sql;dbt;looker;tableau;data model,llm,ashby,https://jobs.ashbyhq.com/GetYourGuide/c9d4a88a-9c92-4a7b-9f13-d8e91875c427
+2026-12-08T20:45+00:00,28,MAIA,Lead AI Engineer (m/w/d) – Remote,Berlin remote,100000,,False,,llm;rag;genai;embedding,arbeitnow,https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925
+2026-12-08T20:45+00:00,27,Solaris,Head of Data & Analytics,Berlin,130000,,False,sql;databricks;redshift;data model;finance,,greenhouse,https://job-boards.greenhouse.io/solarisbank/jobs/8957892002
+2026-12-08T20:45+00:00,26,SumUp,Senior Machine Learning Engineer - Platform Team,"Berlin, Germany",200000,,False,experimentation;finance,kafka;terraform;docker;streaming,greenhouse,https://sumup.com/careers/positions/8712443002?gh_jid=8712443002
+2026-12-08T20:45+00:00,24,Qonto,Senior AI Engineer,"Paris, France remote / Berlin, Germany / Milan, Italy / Madrid, Spain / Barcelona, Spain",,,False,experimentation;finance,llm;agent;prompt,ashby,https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0
+2026-12-08T20:45+00:00,24,Flix,Data Platform Engineer (m/f/d),Berlin,,,False,sql;dbt;pricing,pyspark;kafka;terraform;ci/cd,greenhouse,https://flix.careers/job/8690650002?gh_jid=8690650002
+2026-12-08T20:45+00:00,24,Qorelo,AI Engineer – RAG and Retrieval (m/f/d),Berlin,,,False,experimentation,llm;rag;embedding;vector,arbeitnow,https://www.arbeitnow.com/jobs/companies/qorelo/ai-engineer-rag-and-retrieval-berlin-1107
+2026-12-08T20:45+00:00,23,Statista,Data Engineer - Data Platform & Ontology (m/f/d),Hamburg or Berlin remote,,,False,sql;dbt,terraform;ci/cd;streaming,ashby,https://jobs.ashbyhq.com/statista/c105dbda-f665-41ac-b991-1f153cf55fc0
+2026-12-08T20:45+00:00,22,Solaris,Senior AI Engineer (f/m/d),Berlin,100000,,False,finance,genai;terraform,greenhouse,https://job-boards.greenhouse.io/solarisbank/jobs/8419465002
+2026-12-08T20:45+00:00,20,Statista,Data Engineer (m/f/d),Hamburg or Berlin remote,,,False,sql;data model,llm;agent;docker,ashby,https://jobs.ashbyhq.com/statista/fa9658a6-2ff8-4d50-a228-6ac2ffead4a3
+2026-12-08T20:45+00:00,18,Doctolib,Senior to Senior Staff AI Engineer - Python (x/f/m),Berlin remote,,,False,,llm;agent;langchain;ci/cd,ashby,https://jobs.ashbyhq.com/doctolib/65c5b8bb-18dc-46d4-878a-8890eb2d877a
+2026-12-08T20:45+00:00,18,Doctolib,Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m),Berlin remote,,,False,,llm;rag;agent;prompt,ashby,https://jobs.ashbyhq.com/doctolib/4f59e9cf-6d3c-41df-93ed-f3f461dcb475
+2026-12-08T20:45+00:00,18,Doctolib,Principal AI Engineer (x/f/m),Berlin remote,,,False,,llm;rag;agent;prompt,ashby,https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c
+2026-12-08T20:45+00:00,16,Helsing,Staff AI Research Engineer - ML Engineering,Berlin; London; Munich,,,False,,generative ai;agent;streaming,greenhouse,https://helsing.ai/jobs/4778869101?gh_jid=4778869101
+2026-12-08T20:45+00:00,14,Qonto,Senior Marketing Data Analyst,"Paris, France remote / Berlin, Germany / Milan, Italy / Madrid, Spain / Barcelona, Spain",,,False,sql;tableau;finance,,ashby,https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9
+2026-12-08T20:45+00:00,14,Statista,Senior Data Platform Engineer (m/f/d),Hamburg or Berlin remote,,,False,,agent;mcp;kafka;terraform,ashby,https://jobs.ashbyhq.com/statista/a8b60835-9fee-498a-8461-d13bfb6d42db
+2026-12-08T20:45+00:00,8,WP Engine,Senior Data Engineer,Poland remote,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500018638
+2026-12-08T20:45+00:00,8,Haystack,Senior Data Engineer,Estonia remote,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499033874
+2026-12-08T20:45+00:00,6,Trade Republic,Data Platform Engineer,Berlin,,,False,dbt,,greenhouse,https://traderepublic.com/en-de/about?jobId=6318622003&gh_jid=6318622003
+2026-12-08T20:45+00:00,6,Raisin,People Analytics Manager (m/f/d),"Berlin, Berlin, Germany",,,False,looker;data model,,greenhouse,https://job-boards.eu.greenhouse.io/raisin/jobs/4964227101
+2026-12-08T20:45+00:00,6,QuTwo,"ML Engineer, Model Compression","Stockholm, Stockholm County, Sweden remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4496923667
+2026-12-08T20:45+00:00,6,QuTwo,AI Engineer,"Stockholm, Stockholm County, Sweden remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499032758
+2026-12-08T20:45+00:00,6,LANIAKEA solutions,Applied ML Engineer,Berlin,,,False,,,berlinstartupjobs,https://berlinstartupjobs.com/engineering/applied-ml-engineer-laniakea-solutions/
+2026-12-08T20:45+00:00,5,Amazon,"Data Engineer I, EU AMXL BIT","Munich, Bavaria, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500045248
+2026-12-08T20:45+00:00,5,Haystack,Data Engineer,Estonia remote,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499035911
+2026-12-08T20:45+00:00,4,Helsing,Deployed AI Engineer,Berlin; London; Munich; Paris,,,True,sql,generative ai;streaming,greenhouse,https://helsing.ai/jobs/4516967101?gh_jid=4516967101
+2026-12-08T20:45+00:00,4,Enpal,Web Analytics & Marketing Technology Lead (w/m/d),Berlin,,,True,sql;bigquery;funnel,,ashby,https://jobs.ashbyhq.com/enpal/3ff3820b-f049-4784-a855-a38f6928e48d
+2026-12-08T20:45+00:00,3,Delivery Hero,"Senior / Staff Product Analyst - (Logistics, Service)","Berlin, de",,,False,,,smartrecruiters,https://jobs.smartrecruiters.com/deliveryhero/744000165694349
+2026-12-08T20:45+00:00,3,Personio,Senior Lead - Product & Engineering Analytics (d/f/m),Berlin,,,False,,,personio,https://personio.jobs.personio.de/job/2919744
+2026-12-08T20:45+00:00,3,Grafton Recruitment,Senior Data Analytics Specialist - Commercial & Digitalisierung (gn) P1105,"Bonn, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4497470552
+2026-12-08T20:45+00:00,0,Delivery Hero,Head of Data Protection,"Berlin, de",,,False,,,smartrecruiters,https://jobs.smartrecruiters.com/deliveryhero/744000166016024
+2026-12-08T20:45+00:00,0,Aylo,Technical Data Analyst - Data Warehouse Services,"Nicosia, Nicosia, Cyprus remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4447058248
+2026-12-08T20:45+00:00,0,SafeAD,Machine Learning Engineer,"Karlsruhe, Baden-Württemberg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500047708
+2026-12-08T20:45+00:00,0,Group IASO,DATA ANALYST,"Marousi, Attiki, Greece remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4497472727

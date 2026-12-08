@@ -73,6 +73,11 @@ skills:
   learn:  [llm, rag, genai, generative ai, embedding, vector, agent, mcp, langchain,
            openai, anthropic, prompt, pyspark, kafka, terraform, docker, ci/cd, streaming]
 
+# Skills she has not used yet (from her skills inventory). Used for the % match and "missing" list.
+gaps: [pyspark, spark streaming, kafka, pub/sub, debezium, cdc, terraform, docker, kubernetes, ci/cd,
+       fivetran, airbyte, dlt, flyway, llm, rag, embedding, vector, langchain, a/b test, ab test,
+       statistic, data contract, machine learning, scala, java, aws, gcp, azure, flink, iceberg]
+
 german_required: fließend deutsch|flie(ss|ß)endes deutsch|german \(?(c1|c2|fluent|native)|fluent (in )?german|deutschkenntnisse|verhandlungssicher|business.fluent german|german is (a )?must
 
 # Company career pages, checked directly. "slugs" are guesses for the company's job-board name;

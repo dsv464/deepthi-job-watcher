@@ -335,6 +335,12 @@ def score(j):
         pts += 2 * len(core)
         if not core:
             pts -= 15  # main stack doesn't match her skills
+    # % match: of the skills this job mentions, how many she has (strong = 1, used = 0.6, gap = 0)
+    have_s, have_u = set(s["strong"]), set(s["used"])
+    gaps = [g for g in hit(CFG["gaps"]) if g not in have_s | have_u]
+    total = len(have_s) + len(have_u) + len(gaps)
+    match = round(100 * (len(have_s) + 0.6 * len(have_u)) / total) if total >= 3 else None
+    j.update(match=match, gaps=gaps[:5])
     german = bool(GERMAN.search(j["desc"]))
     if german: pts -= 10
     sal = parse_salary(j["salary_text"]) or parse_salary(j["desc"])
@@ -384,7 +390,9 @@ def fmt(j):
     sal = f"💶 up to €{j['salary']//1000}k" if j["salary"] else "💶 salary not listed"
     lines = [f"<b>{j['score']}</b> · <b>{e(j['title'])}</b>", f"🏢 {e(j['company'] or 'company on link')} · 📍 {e(j['location'][:60])}", sal]
     if j["strong"]: lines.append("✅ " + ", ".join(j["strong"]))
-    if j["learn"]: lines.append("📚 learn: " + ", ".join(j["learn"]))
+    if j.get("match") is not None:
+        lines.append(f"🎯 {j['match']}% match with your profile")
+    if j.get("gaps"): lines.append("🧩 missing: " + ", ".join(j["gaps"]))
     if j["german"]: lines.append("⚠️ German required")
     lines.append(f'<a href="{e(j["url"])}">Apply ({j["source"]})</a>')
     return "\n".join(lines)
@@ -477,11 +485,11 @@ def main():
     with open(JOBS_CSV, "a", newline="") as f:
         w = csv.writer(f)
         if newfile:
-            w.writerow(["found_at", "score", "company", "title", "location", "salary_max_eur", "german", "strong", "learn", "source", "url"])
+            w.writerow(["found_at", "score", "company", "title", "location", "salary_max_eur", "match_pct", "german", "strong", "learn", "source", "url"])
         now = datetime.now(timezone.utc).isoformat(timespec="minutes")
         for j in new:
             w.writerow([now, j["score"], j["company"], j["title"], j["location"], j["salary"] or "",
-                        j["german"], ";".join(j["strong"]), ";".join(j["learn"]), j["source"], j["url"]])
+                        j.get("match") if j.get("match") is not None else "", j["german"], ";".join(j["strong"]), ";".join(j["learn"]), j["source"], j["url"]])
 
 
 if __name__ == "__main__":
