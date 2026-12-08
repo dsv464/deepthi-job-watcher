@@ -413,6 +413,9 @@ def main():
     l = linkedin(); stats["linkedin"] = len(l); jobs += l
     jobs += portals(stats)
     print("source counts:", stats)
+    with open(os.path.join(ROOT, "data", "last_run.json"), "w") as f:
+        json.dump({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "sources": stats,
+                   "companies_not_found": [k for k, v in resolved.items() if not v]}, f, indent=1)
 
     # dedupe by id and by company+title
     new, keys = [], set()
