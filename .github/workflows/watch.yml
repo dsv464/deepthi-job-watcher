@@ -1,8 +1,9 @@
 name: job-watch
 on:
   schedule:
-    - cron: "7,37 5-22 * * *"   # every 30 min, 6:00-23:59 Berlin (odd minutes: GitHub drops many :00/:30 runs)
-    - cron: "13 1,3 * * *"      # twice at night
+    # GitHub cron is UTC only. Fire hourly 07-17 UTC; the check below keeps only
+    # 9, 11, 13, 15 and 17 o'clock Berlin time, so daylight saving is handled.
+    - cron: "7 7-17 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -12,16 +13,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
+      - name: Only at 9, 11, 13, 15, 17 Berlin time (manual runs always go)
+        id: gate
+        run: |
+          h=$(TZ=Europe/Berlin date +%-H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ $h -ge 9 ] && [ $h -le 17 ] && [ $((h % 2)) -eq 1 ]; }; then
+            echo "go=yes" >> $GITHUB_OUTPUT
+          else
+            echo "Skipping: Berlin hour $h"
+          fi
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'yes'
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'yes'
         with: { python-version: "3.12" }
       - run: pip install -q pyyaml
+        if: steps.gate.outputs.go == 'yes'
       - run: python watcher.py
+        if: steps.gate.outputs.go == 'yes'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Save state
+        if: steps.gate.outputs.go == 'yes'
         run: |
           git config user.name job-watcher
           git config user.email job-watcher@users.noreply.github.com
