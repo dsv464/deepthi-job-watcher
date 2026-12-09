@@ -37,3 +37,11 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-08T20:45+00:00,0,Aylo,Technical Data Analyst - Data Warehouse Services,"Nicosia, Nicosia, Cyprus remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4447058248
 2026-12-08T20:45+00:00,0,SafeAD,Machine Learning Engineer,"Karlsruhe, Baden-Württemberg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500047708
 2026-12-08T20:45+00:00,0,Group IASO,DATA ANALYST,"Marousi, Attiki, Greece remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4497472727
+2026-12-09T05:00+00:00,46,CoolPeople Technology,Data Engineer (44483),Czechia remote,,57,False,sql;databricks;finance;data quality,genai;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4489916980
+2026-12-09T05:00+00:00,40,STORM GROUP,Data Engineer – Azure DataLake – H/F,"Paris, Île-de-France, France remote",,22,False,sql,kafka;docker;ci/cd;streaming,linkedin,https://www.linkedin.com/jobs/view/4500209554
+2026-12-09T05:00+00:00,40,OPEN,Data Engineer (French Speaking) – GCP Environment,"Bucharest, Romania remote",,40,False,sql;data quality,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4500214330
+2026-12-09T05:00+00:00,24,STORM GROUP,Data Architect – H/F,"Paris, Île-de-France, France remote",,51,False,sql;bigquery;databricks;kimball,rag,linkedin,https://www.linkedin.com/jobs/view/4500202871
+2026-12-09T05:00+00:00,18,ABB,Data Analytics & BI Manager,Poland remote,,65,False,sql;data model,,linkedin,https://www.linkedin.com/jobs/view/4500209756
+2026-12-09T05:00+00:00,5,Uber,"Growth Analytics & Operations Manager, EMEA Global Accounts","Amsterdam, North Holland, Netherlands remote",,,False,sql,,linkedin,https://www.linkedin.com/jobs/view/4500205813
+2026-12-09T05:00+00:00,4,Free-Work,"AI Engineer (Python,RAG,LLM,MongoDB)-(h/f) (IT) / Freelance","Paris, Île-de-France, France remote",,20,False,,llm;rag,linkedin,https://www.linkedin.com/jobs/view/4499093759
+2026-12-09T05:00+00:00,2,STORM GROUP,AI Engineer GenAI & Agents – H/F,"Paris, Île-de-France, France remote",,,False,,genai;agent,linkedin,https://www.linkedin.com/jobs/view/4500209527
