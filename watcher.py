@@ -352,7 +352,13 @@ def score(j):
 LOCATION_SEARCHED = {"linkedin", "stepstone", "indeed", "xing", "berlinstartupjobs"}
 
 
+REMOTE_REGION_OK = re.compile(r"germany|deutschland|berlin|potsdam|europe|european|emea|\beu\b", re.I)
+
+
 def keep(j):
+    # LinkedIn "remote" results are often remote within another country only (e.g. "Paris, France remote")
+    if j["source"] == "linkedin" and "remote" in j["location"] and not REMOTE_REGION_OK.search(j["location"]):
+        return False
     if not LOC_OK.search(j["location"]) and j["source"] not in LOCATION_SEARCHED:
         return False
     if j["salary"] and j["salary"] < CFG["salary_min_eur"]:

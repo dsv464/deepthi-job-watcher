@@ -17,6 +17,7 @@ title_include:
 title_exclude:
   - intern\b|internship|praktik|werkstudent|working student|trainee|junior|apprentice|thesis
   - sales|recruit|account executive|customer success
+  - h/f|french.speaking|dutch.speaking|polish.speaking|spanish.speaking
 
 exclude_companies:
   - omio   # current employer
