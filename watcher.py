@@ -143,7 +143,7 @@ def linkedin():
     out = []
     for kw in CFG["linkedin"]["keywords"]:
         for loc in CFG["linkedin"]["locations"]:
-            q = {"keywords": kw, "location": loc["location"], "f_TPR": "r7200", "sortBy": "DD"}
+            q = {"keywords": kw, "location": loc["location"], "f_TPR": "r86400", "sortBy": "DD"}
             if loc.get("remote"):
                 q["f_WT"] = "2"
             for start in (0, 25):
@@ -447,6 +447,8 @@ def main():
     l = linkedin(); stats["linkedin"] = len(l); jobs += l
     jobs += portals(stats)
     print("source counts:", stats)
+    with open(os.path.join(ROOT, "data", "runs.log"), "a") as f:
+        f.write(f"{datetime.now(timezone.utc).isoformat(timespec='minutes')} {json.dumps(stats)}\n")
     with open(os.path.join(ROOT, "data", "last_run.json"), "w") as f:
         json.dump({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "sources": stats,
                    "companies_not_found": [k for k, v in resolved.items() if not v]}, f, indent=1)

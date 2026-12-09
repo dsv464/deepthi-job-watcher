@@ -1,8 +1,8 @@
 name: job-watch
 on:
   schedule:
-    - cron: "*/30 5-22 * * *"   # every 30 min, 6:00-23:59 Berlin (winter time)
-    - cron: "0 1,3 * * *"       # twice at night
+    - cron: "7,37 5-22 * * *"   # every 30 min, 6:00-23:59 Berlin (odd minutes: GitHub drops many :00/:30 runs)
+    - cron: "13 1,3 * * *"      # twice at night
   workflow_dispatch: {}
 permissions:
   contents: write

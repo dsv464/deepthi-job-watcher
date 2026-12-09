@@ -1,6 +1,6 @@
 # Job watcher
 
-Checks LinkedIn (jobs posted in the last 2 hours), ~70 company career pages, StepStone, Indeed, XING, Berlin Startup Jobs and Arbeitnow every 30 minutes,
+Checks LinkedIn (jobs posted in the last 24 hours, new ones only), ~70 company career pages, StepStone, Indeed, XING, Berlin Startup Jobs and Arbeitnow every 30 minutes,
 ranks new Berlin, Potsdam and remote data and AI roles against Deepthi's skills, and sends them to your phone (ntfy app or Telegram).
 
 - Edit `config.yaml` to change roles, companies, skills or the salary floor (€75k).
