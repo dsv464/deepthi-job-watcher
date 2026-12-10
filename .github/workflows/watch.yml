@@ -5,6 +5,8 @@ on:
     # 9, 11, 13, 15 and 17 o'clock Berlin time, so daylight saving is handled.
     - cron: "7 7-17 * * *"
   workflow_dispatch: {}
+  push:
+    paths: ["trigger.txt"]   # updating this file starts a check right away
 permissions:
   contents: write
 concurrency: { group: job-watch, cancel-in-progress: false }
@@ -13,11 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Only at 9, 11, 13, 15, 17 Berlin time (manual runs always go)
+      - name: Only at 9, 11, 13, 15, 17 Berlin time (manual and trigger.txt runs always go)
         id: gate
         run: |
           h=$(TZ=Europe/Berlin date +%-H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ $h -ge 9 ] && [ $h -le 17 ] && [ $((h % 2)) -eq 1 ]; }; then
+          if [ "${{ github.event_name }}" != "schedule" ] || { [ $h -ge 9 ] && [ $h -le 17 ] && [ $((h % 2)) -eq 1 ]; }; then
             echo "go=yes" >> $GITHUB_OUTPUT
           else
             echo "Skipping: Berlin hour $h"
