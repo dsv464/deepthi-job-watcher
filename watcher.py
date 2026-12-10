@@ -8,7 +8,7 @@ Run:  python watcher.py            normal run (sends new matches)
       python watcher.py --dry-run  print instead of sending
 Env:  NTFY_TOPIC (ntfy app) and/or TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID
 """
-import csv, html, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -387,8 +387,24 @@ def send(text, url=None, title="New job"):
     if tok:
         data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
                                        "disable_web_page_preview": "true"}).encode()
-        urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20)
-    time.sleep(0.5)
+        for attempt in range(3):
+            try:
+                urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20)
+                break
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")
+                print("telegram error", e.code, body[:200])
+                if e.code == 429:  # rate limited: wait as told, then retry
+                    m = re.search(r'"retry_after":(\d+)', body)
+                    time.sleep(int(m.group(1)) + 1 if m else 5)
+                elif e.code == 400 and attempt == 0:  # formatting problem: send as plain text
+                    data = urllib.parse.urlencode({"chat_id": chat, "text": re.sub(r"<[^>]+>", "", text)}).encode()
+                else:
+                    break
+            except Exception as e:
+                print("telegram error", e)
+                break
+    time.sleep(1.1)  # Telegram allows about 1 message per second per chat
 
 
 def fmt(j):
@@ -471,19 +487,6 @@ def main():
     new.sort(key=lambda j: -j["score"])
     print(f"fetched {len(jobs)}, new matches {len(new)}, first_run={first_run}")
 
-    if first_run:
-        send(f"👋 Job watcher is live. Tracking {len(jobs)} current postings; "
-             f"from now on you'll get each new match here within about 30 to 60 minutes.\n\n"
-             f"Sources that answered: " + ", ".join(f"{k} {v}" for k, v in stats.items()) +
-             f"\n\nTop {min(10, len(new))} current matches:")
-        for j in new[:10]:
-            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
-    else:
-        for j in new[:25]:
-            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
-        if len(new) > 25:
-            send(f"…and {len(new) - 25} more lower-scored matches (see jobs.csv in the repo).")
-
     # keep seen small: drop entries older than 60 days
     cutoff = time.time() - 60 * 86400
     seen = {k: v for k, v in seen.items() if v > cutoff}
@@ -498,6 +501,19 @@ def main():
         for j in new:
             w.writerow([now, j["score"], j["company"], j["title"], j["location"], j["salary"] or "",
                         j.get("match") if j.get("match") is not None else "", j["german"], ";".join(j["strong"]), ";".join(j["learn"]), j["source"], j["url"]])
+
+    if first_run:
+        send(f"👋 Job watcher is live. Tracking {len(jobs)} current postings; "
+             f"from now on you'll get each new match here at 9, 11, 13, 15 and 17 Berlin time.\n\n"
+             f"Sources that answered: " + ", ".join(f"{k} {v}" for k, v in stats.items()) +
+             f"\n\nTop {min(10, len(new))} current matches:")
+        for j in new[:10]:
+            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
+    else:
+        for j in new[:25]:
+            send(fmt(j), j['url'], f"{j['score']} · {j['company'] or j['source']}")
+        if len(new) > 25:
+            send(f"…and {len(new) - 25} more lower-scored matches (see jobs.csv in the repo).")
 
 
 if __name__ == "__main__":
