@@ -45,3 +45,10 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-09T05:00+00:00,5,Uber,"Growth Analytics & Operations Manager, EMEA Global Accounts","Amsterdam, North Holland, Netherlands remote",,,False,sql,,linkedin,https://www.linkedin.com/jobs/view/4500205813
 2026-12-09T05:00+00:00,4,Free-Work,"AI Engineer (Python,RAG,LLM,MongoDB)-(h/f) (IT) / Freelance","Paris, Île-de-France, France remote",,20,False,,llm;rag,linkedin,https://www.linkedin.com/jobs/view/4499093759
 2026-12-09T05:00+00:00,2,STORM GROUP,AI Engineer GenAI & Agents – H/F,"Paris, Île-de-France, France remote",,,False,,genai;agent,linkedin,https://www.linkedin.com/jobs/view/4500209527
+2026-12-10T10:46+00:00,70,Thermondo,Senior Analytics Engineer (m/f/d),Berlin (Zentrale),,78,False,sql;bigquery;looker;tableau;data model,,personio,https://thermondo.jobs.personio.de/job/1922249
+2026-12-10T10:46+00:00,51,SumUp,Analytics Engineer - Global Fraud Prevention,"Berlin, Germany",,60,False,dbt;data model;finance,,greenhouse,https://sumup.com/careers/positions/8938524002?gh_jid=8938524002
+2026-12-10T10:46+00:00,40,KRALLMANN AG,Senior Data Engineer - Azure Cloud (m/w/d),Berlin,100000,43,True,sql;databricks,ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-berlin-452615
+2026-12-10T10:46+00:00,38,LiveEO,Data Engineer - Government Solutions (f/m/x),"Berlin, Berlin, Germany",,43,False,sql;data quality,agent;docker,linkedin,https://www.linkedin.com/jobs/view/4499378583
+2026-12-10T10:46+00:00,16,Acto,AI Engineer – Agentic Systems (Voice) (m/f/d),"Berlin, Germany",,43,False,sql;revenue,llm;agent;langchain;openai,linkedin,https://www.linkedin.com/jobs/view/4485504359
+2026-12-10T10:46+00:00,2,Kake,Senior AI/LLM Engineer (Python) - Remote,"Berlin, Germany",,,False,,llm,linkedin,https://www.linkedin.com/jobs/view/4488538125
+2026-12-10T10:46+00:00,-13,AVIV Group,Staff ML Engineer - Trust & Safety,"Berlin, Berlin, Germany",,,False,,llm;agent,linkedin,https://www.linkedin.com/jobs/view/4484013259
