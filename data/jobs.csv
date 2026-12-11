@@ -52,3 +52,36 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-10T10:46+00:00,16,Acto,AI Engineer – Agentic Systems (Voice) (m/f/d),"Berlin, Germany",,43,False,sql;revenue,llm;agent;langchain;openai,linkedin,https://www.linkedin.com/jobs/view/4485504359
 2026-12-10T10:46+00:00,2,Kake,Senior AI/LLM Engineer (Python) - Remote,"Berlin, Germany",,,False,,llm,linkedin,https://www.linkedin.com/jobs/view/4488538125
 2026-12-10T10:46+00:00,-13,AVIV Group,Staff ML Engineer - Trust & Safety,"Berlin, Berlin, Germany",,,False,,llm;agent,linkedin,https://www.linkedin.com/jobs/view/4484013259
+2026-12-11T06:44+00:00,66,Seven Senders,Data Engineer (f/m/x),"Berlin, Berlin, Germany",,52,False,sql;dbt;databricks;redshift;looker,kafka;streaming,linkedin,https://www.linkedin.com/jobs/view/4498558483
+2026-12-11T06:44+00:00,58,Phoenix Contact,Senior Data Engineer Integration m/w/d,"Blomberg, North Rhine-Westphalia, Germany remote",,53,False,sql;dbt;oracle,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4458743288
+2026-12-11T06:44+00:00,51,Scalable Capital,(Senior) Data Engineer (m/f/x),"Berlin, Berlin, Germany",,40,False,sql;dbt;data model;finance,pyspark;kafka;terraform;streaming,linkedin,https://www.linkedin.com/jobs/view/4483550346
+2026-12-11T06:44+00:00,46,Windhoff Group,Senior Data Engineer (m/w/d) – Schwerpunkt Databricks,Berlin remote,,52,True,sql;databricks;star schema,kafka;streaming,arbeitnow,https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-data-engineer-schwerpunkt-databricks-berlin-185913
+2026-12-11T06:44+00:00,32,mobile.de,Senior Data Engineer (d/f/m) - 12 month FTC,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492219437
+2026-12-11T06:44+00:00,32,Empion by Factorial,Senior Data Engineer – Microsoft Fabric (m/w/d),Berlin Metropolitan Area,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500830170
+2026-12-11T06:44+00:00,32,SDX AG,Senior Data Engineer / Senior Data Analytics Developer (m/w/d),"Frankfurt am Main, Hesse, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498715744
+2026-12-11T06:44+00:00,32,Boehringer Ingelheim,Senior Data Engineer - Clinical Data Products,"Ingelheim am Rhein, Rhineland-Palatinate, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500811485
+2026-12-11T06:44+00:00,32,TRILUX,Senior Data Engineer (m/w/d),"Cologne Bonn Region, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492146731
+2026-12-11T06:44+00:00,28,LichtBlick SE,Analytics Engineer (gn),"Hamburg, Hamburg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500844879
+2026-12-11T06:44+00:00,28,Jobster,Lead Data & Analytics Engineer (d/f/m) - Jobbird.com,"Düsseldorf, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499678515
+2026-12-11T06:44+00:00,24,LVM Versicherung,Data Engineer (m/w/d),"Münster, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500823070
+2026-12-11T06:44+00:00,24,MicroHarvest,Bioprocess Data Engineer,"Hamburg, Hamburg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498712374
+2026-12-11T06:44+00:00,24,Liebherr Group,Data Engineer Bereich Shared Service Center IT (m/w/d),"Biberach an der Riß, Baden-Württemberg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492139905
+2026-12-11T06:44+00:00,24,Wavestone,(Senior) Consultant Data & AI – Data Engineer / AI Solutions (all genders),Germany remote,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4490460309
+2026-12-11T06:44+00:00,21,IP Dynamics GmbH,(Senior) Data Engineer – PostgreSQL (m/w/d),"Hamburg, Hamburg, Germany remote",,,True,sql,,linkedin,https://www.linkedin.com/jobs/view/4500807864
+2026-12-11T06:44+00:00,14,zetaglobal,"Senior Software Engineer, Data Platform",Berlin,,32,False,sql;data quality,terraform,arbeitnow,https://www.arbeitnow.com/jobs/companies/zetaglobal/senior-software-engineer-data-platform-berlin-468232
+2026-12-11T06:44+00:00,14,Carhartt WIP (Work In Progress),Data Analyst (m/f/x),"Weil am Rhein, Baden-Württemberg, Germany remote",,90,False,sql;data model;data quality,,linkedin,https://www.linkedin.com/jobs/view/4498748409
+2026-12-11T06:44+00:00,14,Deloitte,Senior Cloud Data Platform Engineer (m/w/d),"Berlin, Berlin, Germany",,18,False,databricks,terraform;docker;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4337231404
+2026-12-11T06:44+00:00,3,medinix Information Systems GmbH,Data Analyst - Business Intelligence / Tableau (m/w/d),"St. Ingbert, Saarland, Germany remote",,,False,tableau,,linkedin,https://www.linkedin.com/jobs/view/4498727664
+2026-12-11T06:44+00:00,0,Axel Springer,Data & Analytics Consultant (m/w/d),"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500871857
+2026-12-11T06:44+00:00,0,Grainset Data,Data Platform Engineer,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499684950
+2026-12-11T06:44+00:00,0,Layla AI Travel Agency,Marketing Data Analyst,"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498779585
+2026-12-11T06:44+00:00,0,ISR Information Products AG,Senior Consultant SAP Data & Analytics (m/w/d),"Hamburg, Hamburg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4324239870
+2026-12-11T06:44+00:00,0,Rheinmetall,Senior AI / ML Engineer - KI-gestützte Erdbeobachtungssysteme (m/w/d),"Bremen, Bremen, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498729921
+2026-12-11T06:44+00:00,0,Covestro,Senior AI Engineer IT-HR Platform (m/f/d) – with salary details,"Leverkusen, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492005896
+2026-12-11T06:44+00:00,0,Jobgether,Middle AI/ML Engineer,Germany remote,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499777968
+2026-12-11T06:44+00:00,0,Riverty,Senior Data Analyst (m/f/d),"Verl, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4501318034
+2026-12-11T06:44+00:00,0,STARK,Data Analyst (All genders),"Munich, Bavaria, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4499728130
+2026-12-11T06:44+00:00,0,BoF Careers,Data Analyst (m/f/x),"Weil am Rhein, Baden-Württemberg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4500108128
+2026-12-11T06:44+00:00,0,Rheinmetall,Data Analyst (m/w/d),"Hamburg, Hamburg, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498741403
+2026-12-11T06:44+00:00,0,taod Consulting GmbH,Data & AI Engineer (m/w/d),"Cologne, North Rhine-Westphalia, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4498796350
+2026-12-11T06:44+00:00,-11,Rematiq Gmbh,Principal AI Engineer,Berlin,,,False,finance,agent,arbeitnow,https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/principal-ai-engineer-berlin-23144
