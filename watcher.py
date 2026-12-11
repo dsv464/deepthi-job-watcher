@@ -355,9 +355,17 @@ LOCATION_SEARCHED = {"linkedin", "stepstone", "indeed", "xing", "berlinstartupjo
 REMOTE_REGION_OK = re.compile(r"germany|deutschland|berlin|potsdam|europe|european|emea|\beu\b", re.I)
 
 
+FULLY_REMOTE = re.compile(r"fully remote|100\s?% remote|remote.first|remote within (germany|europe|the eu)|work from anywhere|remote position|remote role|\\(remote\\)|- remote|mobiles arbeiten|vollständig remote", re.I)
+
+
 def keep(j):
     # LinkedIn "remote" results are often remote within another country only (e.g. "Paris, France remote")
     if j["source"] == "linkedin" and "remote" in j["location"] and not REMOTE_REGION_OK.search(j["location"]):
+        return False
+    # LinkedIn's "remote" filter also returns on-site jobs elsewhere in Germany: outside Berlin/Potsdam,
+    # keep them only if the description clearly says the role is remote.
+    if j["source"] == "linkedin" and not re.search(r"berlin|potsdam", j["location"], re.I) \
+            and not FULLY_REMOTE.search(j["title"] + " " + j["desc"]):
         return False
     if not LOC_OK.search(j["location"]) and j["source"] not in LOCATION_SEARCHED:
         return False
