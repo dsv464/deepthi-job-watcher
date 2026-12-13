@@ -91,3 +91,10 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-12T06:44+00:00,11,Weiler Consult GmbH,"AI Engineer, Agentic AI (m/w/d)",Berlin remote,115000,,False,,llm;agent;prompt,arbeitnow,https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/ai-engineer-agentic-ai-berlin-31383
 2026-12-12T06:44+00:00,0,Zalando,Principal Product Analyst (all genders),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4457253645
 2026-12-12T06:44+00:00,0,Marsh,Risk Consultant - Strategy & Analytics (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4458797842
+2026-12-13T06:44+00:00,32,Tripledot Studios,Senior Data Engineer,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492960126
+2026-12-13T06:44+00:00,24,Instaffo,Cloud Data Engineer (all genders),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4403169398
+2026-12-13T06:44+00:00,10,Revolut,Applied AI Engineer (InfoSec),"Berlin, Germany",,37,False,sql;finance,llm,linkedin,https://www.linkedin.com/jobs/view/4492803181
+2026-12-13T06:44+00:00,0,Pennylane,Senior Data Analyst - Acquisition,Berlin Metropolitan Area,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4485213743
+2026-12-13T06:44+00:00,0,Deloitte,Senior Consultant AI Engineer (m/w/d),"Berlin, Berlin, Germany",,10,True,,llm;rag;agent;langchain,linkedin,https://www.linkedin.com/jobs/view/4485622789
+2026-12-13T06:44+00:00,-6,adesso SE,Azure AI Engineer - Agentic Systems (all genders),"Berlin, Berlin, Germany",,12,False,,llm;rag;agent;mcp,linkedin,https://www.linkedin.com/jobs/view/4458950148
+2026-12-13T06:44+00:00,-12,Skdse,Machine Learning Engineer – Agentic Command & Control (All genders),"Berlin; Munich, Bavaria",,15,False,,agent;ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323
