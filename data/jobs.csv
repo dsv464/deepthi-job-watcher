@@ -98,3 +98,14 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-13T06:44+00:00,0,Deloitte,Senior Consultant AI Engineer (m/w/d),"Berlin, Berlin, Germany",,10,True,,llm;rag;agent;langchain,linkedin,https://www.linkedin.com/jobs/view/4485622789
 2026-12-13T06:44+00:00,-6,adesso SE,Azure AI Engineer - Agentic Systems (all genders),"Berlin, Berlin, Germany",,12,False,,llm;rag;agent;mcp,linkedin,https://www.linkedin.com/jobs/view/4458950148
 2026-12-13T06:44+00:00,-12,Skdse,Machine Learning Engineer – Agentic Command & Control (All genders),"Berlin; Munich, Bavaria",,15,False,,agent;ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323
+2026-12-14T06:44+00:00,52,INTERSPORT Digital GmbH,Data Engineer – Fulfillment & Logistics Data (m/w/d),Germany remote,,53,False,sql;dbt;looker,kafka;terraform;streaming,linkedin,https://www.linkedin.com/jobs/view/4458622602
+2026-12-14T06:44+00:00,44,ANGEHEUERT GmbH,Senior Data Engineer (m/w/d),Berlin,,48,True,sql;dbt,agent;ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-data-engineer-berlin-62048
+2026-12-14T06:44+00:00,44,Employer Brand Anchor,Senior Data Engineer (m/w/d),"Berlin, Berlin, Germany",,48,True,sql;dbt,agent;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4501794084
+2026-12-14T06:44+00:00,32,adesso SE,Cloud Data Engineer - Databricks (all genders),"Berlin, Berlin, Germany",,,False,databricks,pyspark,linkedin,https://www.linkedin.com/jobs/view/4139519415
+2026-12-14T06:44+00:00,24,GetYourGuide,"Senior Data Analyst, Product",Berlin remote,,56,False,sql;looker;data model;experimentation;funnel,llm,ashby,https://jobs.ashbyhq.com/GetYourGuide/12922a16-8d39-4690-bad7-d7dfdf343733
+2026-12-14T06:44+00:00,24,adesso SE,Cloud Data Engineer AWS / Google Cloud (all genders),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/3861717711
+2026-12-14T06:44+00:00,12,ANGEHEUERT GmbH,Data Platform Engineer (m/w/d),Berlin,,48,True,sql;dbt,agent;ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/data-platform-engineer-berlin-403464
+2026-12-14T06:44+00:00,0,Employer Brand Anchor,Data Platform Engineer (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4501795040
+2026-12-14T06:44+00:00,0,REK Berlin Home Service GmbH,Senior AI Engineer (m/w/d) – Bereich Business Partnering,"Berlin, Berlin, Germany",,32,True,sql,llm;rag;agent;mcp,linkedin,https://www.linkedin.com/jobs/view/4499900634
+2026-12-14T06:44+00:00,0,Deloitte,(Senior) Manager M&A Analytics / Transaction Diligence (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4243059751
+2026-12-14T06:44+00:00,0,Transition Partners,Principal Data Platform Engineer,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4491583300
