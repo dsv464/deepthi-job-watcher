@@ -126,3 +126,19 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-16T06:44+00:00,0,Just Eat Takeaway.com,Product Analyst,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4491678772
 2026-12-16T06:44+00:00,0,FUNKE,Data Analyst (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4492672856
 2026-12-16T06:44+00:00,0,Unzer,People Controlling and Analytics Manager (m/f/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4478558024
+2026-12-17T06:44+00:00,58,Unzer,(Senior) Data Engineer - Data Platform (m/f/d),"Berlin, Berlin, Germany",,48,False,sql;dbt;redshift;data quality,kafka;terraform;docker;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4494445425
+2026-12-17T06:44+00:00,45,Arsipa,Senior Data Engineer (w/m/d) - Berlin,"Berlin, Berlin, Germany",,37,False,sql,agent;terraform;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4501174324
+2026-12-17T06:44+00:00,35,Kayak,Data Engineer,Berlin Office,,20,False,sql,kafka,arbeitnow,https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325
+2026-12-17T06:44+00:00,32,SAP,Senior Data Engineer (f/m/d) for Applied Research,"Potsdam, Brandenburg, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4501164346
+2026-12-17T06:44+00:00,28,Artefactlinkedin,Senior Applied AI Engineer (m/w/d),"Berlin, Berlin; Hamburg, Hamburg; München, Bavaria",,44,True,sql;dbt;bigquery;databricks;finance,llm;rag;genai;agent,arbeitnow,https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438
+2026-12-17T06:44+00:00,28,Artefact,Senior Applied AI Engineer (m/w/d),"Berlin, Berlin; Hamburg, Hamburg; München, Bavaria",,44,True,sql;dbt;bigquery;databricks;finance,llm;rag;genai;agent,arbeitnow,https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360
+2026-12-17T06:44+00:00,24,PACE Aerospace &amp; IT,Data Engineer / Data Analyst (m/f/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502159783
+2026-12-17T06:44+00:00,24,Deloitte,Senior Consultant Data Engineering / Azure / GCP (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4243065184
+2026-12-17T06:44+00:00,24,KPMG IT Service GmbH,Data Engineer / Data Platform Engineer (w/m/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4453213045
+2026-12-17T06:44+00:00,12,Deloitte,Senior Consultant SAP Analytics (m/w/d) in Berlin,"Berlin, Berlin, Germany",,,False,databricks,agent,linkedin,https://www.linkedin.com/jobs/view/4243063437
+2026-12-17T06:44+00:00,10,Hilobyaktiia,Machine Learning Engineer (m/f/d),Germany remote,,24,False,databricks,docker;ci/cd,arbeitnow,https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102
+2026-12-17T06:44+00:00,10,Verti Versicherung AG,Data Analyst CRM / Clients Data Analyst (m/w/d),"Tempelhof-Schöneberg, Berlin, Germany",,,False,sql;funnel,,linkedin,https://www.linkedin.com/jobs/view/4501193933
+2026-12-17T06:44+00:00,3,Deloitte,(Senior) Manager Finance Analytics (m/w/d),"Berlin, Berlin, Germany remote",,,False,finance,,linkedin,https://www.linkedin.com/jobs/view/4424133055
+2026-12-17T06:44+00:00,0,EY,(Senior) Consultant Data & Analytics - People Advisory Services (f/m/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4486391047
+2026-12-17T06:44+00:00,0,Multiverse,Senior Fullstack AI Engineer (w/m/d),"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4501148207
+2026-12-17T06:44+00:00,0,Dott,People Analytics & Development Partner (all genders) in Berlin,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502107549
