@@ -156,3 +156,15 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-18T06:44+00:00,24,Sirius Facilities GmbH,Data Engineer (everyone is welcome),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502005383
 2026-12-18T06:44+00:00,2,EY,Berater AWS / Azure Cloud Services & Snowflake Data Platform - AI & Data (w/m/d),"Berlin, Berlin, Germany",,20,False,,,linkedin,https://www.linkedin.com/jobs/view/4440157192
 2026-12-18T06:44+00:00,0,SAP,Senior AI Engineer (f/m/d) for Physical AI Data & Analytics,"Potsdam, Brandenburg, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4493452881
+2026-12-19T06:44+00:00,56,thinkcell,Analytics Engineer (f/m/d) (Fixed term: 18 months contract),"Berlin, Berlin, Germany",,76,False,sql;dbt;data model;finance;data quality,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4502954528
+2026-12-19T06:44+00:00,41,FUNKE,Analytics Engineer (m/w/d),"Berlin, Berlin, Germany",,80,False,sql;dbt,,linkedin,https://www.linkedin.com/jobs/view/4493833924
+2026-12-19T06:44+00:00,28,N26,Senior Analytics Manager - Grow & Engage,"Berlin, Barcelona",,63,False,sql;looker;tableau;experimentation;revenue,llm,greenhouse,https://n26.com/en-eu/careers/positions/8305606?gh_jid=8305606
+2026-12-19T06:44+00:00,28,Eberlein Kunz,Analytics Engineer (m/w/d) – Data Products & AI,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4503967007
+2026-12-19T06:44+00:00,26,SoTalent,Product Analyst,"Berlin, Germany",,80,False,sql;dbt;dimensional model;data model;experimentation,,linkedin,https://www.linkedin.com/jobs/view/4502557594
+2026-12-19T06:44+00:00,26,Cloudbeds,Senior Data Scientist / ML Engineer,"Berlin, Berlin, Germany",,49,False,dbt;experimentation;revenue;pricing;data quality,agent;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4503999679
+2026-12-19T06:44+00:00,24,Diconium,Senior Consultant Data Engineering and/or Data Architecture (all genders),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4414680649
+2026-12-19T06:44+00:00,24,Redcare Pharmacy,Senior Product Analyst (m/f/d),"Cologne, North Rhine-Westphalia, Germany remote",,82,False,sql;looker;tableau;experimentation;funnel,,linkedin,https://www.linkedin.com/jobs/view/4485824825
+2026-12-19T06:44+00:00,18,SoundCloud,"Director, Data Science & Analytics","Berlin, Berlin, Germany",,50,False,dbt;bigquery;experimentation;data quality,kafka;streaming,linkedin,https://www.linkedin.com/jobs/view/4504142706
+2026-12-19T06:44+00:00,0,Eberlein Kunz,Senior Data Analyst (m/w/d) – Data Products & AI,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502528060
+2026-12-19T06:44+00:00,0,Adsquare,Staff Data Platform Engineer (m/f/d),"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4483438355
+2026-12-19T06:44+00:00,-10,Voize,Senior ML Engineer - Agents (m/f/d),Berlin,,,False,,llm;agent;prompt,arbeitnow,https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501
