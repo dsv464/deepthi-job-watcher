@@ -184,3 +184,16 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-21T06:44+00:00,0,Instaffo,Software Engineer (w/m/d) – Data Platforms,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4454060129
 2026-12-21T06:44+00:00,0,Workday,Sr. Prism Analytics Consultant - Workday Success Plans,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4450826114
 2026-12-21T06:44+00:00,-25,Presales Unleashed GmbH,AI Engineer (m/w/d),Berlin remote,,,True,,,arbeitnow,https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342
+2026-12-21T16:49+00:00,44,WaveSix,AI Engineer (m/f/d),"Berlin, Berlin, Germany",,34,False,sql;dbt;bigquery;data model,llm;rag;genai;embedding,linkedin,https://www.linkedin.com/jobs/view/4502882308
+2026-12-21T16:49+00:00,32,DKB | Deutsche Kreditbank AG,Senior Data Engineer - Banksteuerung,"Berlin, Berlin, Germany remote",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502869620
+2026-12-21T16:49+00:00,32,DKB | Deutsche Kreditbank AG,Senior Data Engineer - Geschäftskunden,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502877347
+2026-12-21T16:49+00:00,26,DKB | Deutsche Kreditbank AG,Data Engineer - Retail Banking,"Berlin, Berlin, Germany remote",,73,True,sql,,linkedin,https://www.linkedin.com/jobs/view/4502883038
+2026-12-21T16:49+00:00,9,One Thousand,AI Engineer (m/w/d),"Berlin, Berlin, Germany",,44,False,sql,agent,linkedin,https://www.linkedin.com/jobs/view/4504036086
+2026-12-21T16:49+00:00,3,DKB | Deutsche Kreditbank AG,Data Analyst Finance,"Berlin, Berlin, Germany",,,False,finance,,linkedin,https://www.linkedin.com/jobs/view/4502869623
+2026-12-21T16:49+00:00,0,calimoto GmbH,Senior Data Analyst – Product & Growth (m/w/d),"Potsdam, Brandenburg, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4504582180
+2026-12-21T16:49+00:00,0,FactFinder,Senior Data Analyst – Product & E-Commerce Analytics (m/f/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4502881823
+2026-12-21T16:49+00:00,0,Deloitte,Senior Consultant Data Analytics & Business Insights (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4317051029
+2026-12-21T16:49+00:00,-4,DKB | Deutsche Kreditbank AG,Business & Data Analyst,"Berlin, Berlin, Germany",,,True,sql,,linkedin,https://www.linkedin.com/jobs/view/4502872498
+2026-12-21T16:49+00:00,-12,Capgemini Invent,Senior Consultant AI Engineering - Public Sector (w/m/d),"Berlin, Berlin, Germany",,,False,,genai,linkedin,https://www.linkedin.com/jobs/view/4503112170
+2026-12-21T16:49+00:00,-12,Deloitte,Consultant AI Engineering (m/w/d),"Berlin, Berlin, Germany",,15,False,,genai;langchain,linkedin,https://www.linkedin.com/jobs/view/4454388224
+2026-12-21T16:49+00:00,-25,Charité CFM Facility Management GmbH,"Controller mit Schwerpunkt BI und Reporting (m/w/d) Schwerpunkt SAP BW, SAP Analytics Cloud und Controlling","Berlin, Germany",,,True,,,linkedin,https://www.linkedin.com/jobs/view/4504594508
