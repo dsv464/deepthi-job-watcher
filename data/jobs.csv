@@ -175,3 +175,12 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-20T06:44+00:00,20,Capgemini,SAP Senior Consultant / Data & AI Engineer (w/m/d),"Berlin, Berlin, Germany",,80,False,sql;databricks,generative ai,linkedin,https://www.linkedin.com/jobs/view/4438261475
 2026-12-20T06:44+00:00,14,GENO Broker GmbH,Data Analyst (m/w/d),"Frankfurt, Hesse, Germany remote",,90,False,sql;databricks;tableau,,linkedin,https://www.linkedin.com/jobs/view/4502598173
 2026-12-20T06:44+00:00,0,Melotech,AI/ML Engineer,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4480713115
+2026-12-21T06:44+00:00,46,Tieto,Senior Data Engineer (m/f/d) - Tieto Tech Consulting,"Berlin, Berlin, Germany",,47,True,sql;databricks;dimensional model;data model,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4488497980
+2026-12-21T06:44+00:00,44,Deloitte,Consultant Data Engineering (m/w/d),"Berlin, Berlin, Germany",,32,False,sql;databricks,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4454505204
+2026-12-21T06:44+00:00,26,Deutsche Bahn,Data Engineer:in,"Berlin, Berlin, Germany",,40,True,sql,docker;streaming,linkedin,https://www.linkedin.com/jobs/view/4504563095
+2026-12-21T06:44+00:00,24,Publicis Sapient,Data Engineering - Senior Manager,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4450472916
+2026-12-21T06:44+00:00,7,Hyra,Data Analyst,Germany remote,85000,,False,finance,,linkedin,https://www.linkedin.com/jobs/view/4504531663
+2026-12-21T06:44+00:00,6,Deloitte,Consultant Data Science & ML Engineering (m/w/d),"Berlin, Berlin, Germany",,27,False,sql,,linkedin,https://www.linkedin.com/jobs/view/4454388223
+2026-12-21T06:44+00:00,0,Instaffo,Software Engineer (w/m/d) – Data Platforms,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4454060129
+2026-12-21T06:44+00:00,0,Workday,Sr. Prism Analytics Consultant - Workday Success Plans,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4450826114
+2026-12-21T06:44+00:00,-25,Presales Unleashed GmbH,AI Engineer (m/w/d),Berlin remote,,,True,,,arbeitnow,https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342
