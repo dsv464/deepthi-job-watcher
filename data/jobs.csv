@@ -197,3 +197,6 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-21T16:49+00:00,-12,Capgemini Invent,Senior Consultant AI Engineering - Public Sector (w/m/d),"Berlin, Berlin, Germany",,,False,,genai,linkedin,https://www.linkedin.com/jobs/view/4503112170
 2026-12-21T16:49+00:00,-12,Deloitte,Consultant AI Engineering (m/w/d),"Berlin, Berlin, Germany",,15,False,,genai;langchain,linkedin,https://www.linkedin.com/jobs/view/4454388224
 2026-12-21T16:49+00:00,-25,Charité CFM Facility Management GmbH,"Controller mit Schwerpunkt BI und Reporting (m/w/d) Schwerpunkt SAP BW, SAP Analytics Cloud und Controlling","Berlin, Germany",,,True,,,linkedin,https://www.linkedin.com/jobs/view/4504594508
+2026-12-22T06:44+00:00,47,voize,Analytics Engineer - Product (m/f/d),"Berlin, Berlin, Germany",,67,False,sql;dbt;data model;experimentation,agent,linkedin,https://www.linkedin.com/jobs/view/4504858423
+2026-12-22T06:44+00:00,0,Reply,Senior Cloud & Data Architect (m/w/d),"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4503103677
+2026-12-22T06:44+00:00,-14,Collaboration Betters The World GmbH,AI Engineer – Generative AI & LLM (m/w/d),Berlin,75000,7,True,,llm;rag;genai;generative ai,arbeitnow,https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-engineer-generative-ai-llm-berlin-499354
