@@ -206,3 +206,6 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-22T14:56+00:00,48,WARDOW GmbH,"Senior Data Engineer (w/m/d) – Data Integration, Data Warehouse","Potsdam, Brandenburg, Germany",,69,True,sql;dbt;tableau,kafka,linkedin,https://www.linkedin.com/jobs/view/4503175812
 2026-12-22T14:56+00:00,41,metrify smart metering,Data Engineer (Operations Platform) (m/f/d) | Berlin,"Berlin, Germany",,64,False,sql;dbt,,linkedin,https://www.linkedin.com/jobs/view/4503192887
 2026-12-22T14:56+00:00,-4,Tieto,Senior AI Engineer (m/f/d) - Tieto Tech Consulting,"Berlin, Berlin, Germany",,23,False,data quality,llm;rag;genai;generative ai,linkedin,https://www.linkedin.com/jobs/view/4463758123
+2026-12-23T06:44+00:00,59,Tourlane,Data Engineer (f/m/x),Berlin remote,,44,False,sql;dbt;looker;data model;snowplow,llm;terraform;streaming,ashby,https://jobs.ashbyhq.com/tourlane/ee97772a-c2f2-4018-9204-b750c134ecf9
+2026-12-23T06:44+00:00,28,One-Day Choir Collective,TRACKING & ANALYTICS ENGINEER (m/w/d) Ei,"Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4503558399
+2026-12-23T06:44+00:00,12,SumUp,Head of People Tech & Analytics,"Berlin, Germany",,65,False,tableau;finance,,greenhouse,https://sumup.com/careers/positions/8996579002?gh_jid=8996579002
