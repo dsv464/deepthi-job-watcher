@@ -218,3 +218,7 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-23T14:49+00:00,0,Deloitte,AI Engineer Financial Services / Banking & Capital Markets (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4496780137
 2026-12-23T14:49+00:00,0,Deloitte,Senior Consultant AI Engineering (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4427693519
 2026-12-23T14:49+00:00,0,BarmeniaGothaer,AI Engineer* / Data Scientist*,"Cologne, North Rhine-Westphalia, Germany remote",,27,True,databricks,llm;rag;genai;agent,linkedin,https://www.linkedin.com/jobs/view/4505909971
+2026-12-24T06:44+00:00,38,Schwarz Digits,Data Engineer - Berlin (m/w/d),"Berlin, Berlin, Germany",,20,False,,kafka;docker;ci/cd;streaming,linkedin,https://www.linkedin.com/jobs/view/4504694555
+2026-12-24T06:44+00:00,14,MAIA,(Senior) AI Engineer (m/f/d) – Remote,Berlin remote,95000,27,False,data model,llm;rag;genai;embedding,arbeitnow,https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246
+2026-12-24T06:44+00:00,10,Deloitte,Senior Consultant Data Science & ML Engineering (m/w/d),"Berlin, Berlin, Germany",,23,False,sql,docker,linkedin,https://www.linkedin.com/jobs/view/4296411190
+2026-12-24T06:44+00:00,-4,Fielmann Group,Data Analyst (w/m/d),"Hamburg, Hamburg, Germany remote",,,True,sql,,linkedin,https://www.linkedin.com/jobs/view/4504942626
