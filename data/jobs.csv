@@ -229,3 +229,7 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-25T06:44+00:00,0,Just Eat Takeaway.com,Senior Product Analyst,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4506337103
 2026-12-25T06:44+00:00,-8,Resonance,Graduate Applied AI Engineer,Berlin,,30,False,,llm;embedding;agent;anthropic,arbeitnow,https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945
 2026-12-25T06:44+00:00,-8,Resonance,Senior Applied AI Engineer,Berlin,,30,False,,llm;embedding;agent;anthropic,arbeitnow,https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583
+2026-12-25T14:41+00:00,0,A11,Senior Data Analyst (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4473291201
+2026-12-25T14:41+00:00,0,Deloitte,Senior Consultant M&A Analytics - Transaction Diligence (m/w/d) in Berlin,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4369097514
+2026-12-25T14:41+00:00,0,EY,Data Architect - Digital Health Excellence Center (w/m/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4385082546
+2026-12-25T14:41+00:00,-8,Ambrosys,Senior Software Developer - Mobility & Traffic Analytics,"Potsdam, Brandenburg, Germany",90653,27,False,data quality,kafka;streaming,linkedin,https://www.linkedin.com/jobs/view/4355091981
