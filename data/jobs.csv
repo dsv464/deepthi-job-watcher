@@ -222,3 +222,10 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-24T06:44+00:00,14,MAIA,(Senior) AI Engineer (m/f/d) – Remote,Berlin remote,95000,27,False,data model,llm;rag;genai;embedding,arbeitnow,https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246
 2026-12-24T06:44+00:00,10,Deloitte,Senior Consultant Data Science & ML Engineering (m/w/d),"Berlin, Berlin, Germany",,23,False,sql,docker,linkedin,https://www.linkedin.com/jobs/view/4296411190
 2026-12-24T06:44+00:00,-4,Fielmann Group,Data Analyst (w/m/d),"Hamburg, Hamburg, Germany remote",,,True,sql,,linkedin,https://www.linkedin.com/jobs/view/4504942626
+2026-12-25T06:44+00:00,14,Resonance,Applied AI Engineer,Berlin,,44,False,sql,llm;embedding;agent;mcp,arbeitnow,https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119
+2026-12-25T06:44+00:00,9,Deichmann,(Senior) ML Engineer / Data Scientist Customer Data (m/w/d),"Essen, North Rhine-Westphalia, Germany remote",,70,True,sql;databricks;pricing,ci/cd,linkedin,https://www.linkedin.com/jobs/view/4433670566
+2026-12-25T06:44+00:00,3,HDI Group,AI Engineer - Schwerpunkt Automatisierung,"Hilden, North Rhine-Westphalia, Germany remote",,44,True,sql,llm;agent;streaming,linkedin,https://www.linkedin.com/jobs/view/4428105984
+2026-12-25T06:44+00:00,0,Tripledot Studios,Data Analyst,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4473002500
+2026-12-25T06:44+00:00,0,Just Eat Takeaway.com,Senior Product Analyst,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4506337103
+2026-12-25T06:44+00:00,-8,Resonance,Graduate Applied AI Engineer,Berlin,,30,False,,llm;embedding;agent;anthropic,arbeitnow,https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945
+2026-12-25T06:44+00:00,-8,Resonance,Senior Applied AI Engineer,Berlin,,30,False,,llm;embedding;agent;anthropic,arbeitnow,https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583
