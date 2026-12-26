@@ -234,3 +234,7 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-25T14:41+00:00,0,EY,Data Architect - Digital Health Excellence Center (w/m/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4385082546
 2026-12-25T14:41+00:00,-8,Ambrosys,Senior Software Developer - Mobility & Traffic Analytics,"Potsdam, Brandenburg, Germany",90653,27,False,data quality,kafka;streaming,linkedin,https://www.linkedin.com/jobs/view/4355091981
 2026-12-26T06:44+00:00,8,EY,(Senior) Manager Data & Analytics - Consulting (Financial Services) (w/m/d),"Berlin, Berlin, Germany",,53,False,databricks,,linkedin,https://www.linkedin.com/jobs/view/4385091132
+2026-12-26T14:06+00:00,24,Deloitte,Manager AI & Data Engineering (m/w/d),"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4262632247
+2026-12-26T14:06+00:00,20,Simon-Kucher,Lead Software Engineer - Cloud & Data Platforms (m/f/d),"Berlin, Berlin, Germany",,30,False,redshift;data model;pricing,pyspark;docker;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4472636577
+2026-12-26T14:06+00:00,12,Deloitte,Manager AI & Data Analytics / Data Science (m/w/d) in Berlin,"Berlin, Berlin, Germany",,37,False,sql;tableau,,linkedin,https://www.linkedin.com/jobs/view/4318199028
+2026-12-26T14:06+00:00,0,Deloitte,(Senior) Manager SAP Analytics (m/w/d) in Berlin,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4378684412
