@@ -238,3 +238,5 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-26T14:06+00:00,20,Simon-Kucher,Lead Software Engineer - Cloud & Data Platforms (m/f/d),"Berlin, Berlin, Germany",,30,False,redshift;data model;pricing,pyspark;docker;ci/cd,linkedin,https://www.linkedin.com/jobs/view/4472636577
 2026-12-26T14:06+00:00,12,Deloitte,Manager AI & Data Analytics / Data Science (m/w/d) in Berlin,"Berlin, Berlin, Germany",,37,False,sql;tableau,,linkedin,https://www.linkedin.com/jobs/view/4318199028
 2026-12-26T14:06+00:00,0,Deloitte,(Senior) Manager SAP Analytics (m/w/d) in Berlin,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4378684412
+2026-12-27T14:27+00:00,12,KAYAK,Staff Data Platform Engineer,"Berlin, Berlin, Germany",,20,False,data quality,kafka;ci/cd;streaming,linkedin,https://www.linkedin.com/jobs/view/4474748111
+2026-12-27T14:27+00:00,0,ICEYE,"Forward Deployed AI Engineer, Germany",Berlin Metropolitan Area,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4457317258
