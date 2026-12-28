@@ -240,3 +240,5 @@ found_at,score,company,title,location,salary_max_eur,match_pct,german,strong,lea
 2026-12-26T14:06+00:00,0,Deloitte,(Senior) Manager SAP Analytics (m/w/d) in Berlin,"Berlin, Berlin, Germany",,,False,,,linkedin,https://www.linkedin.com/jobs/view/4378684412
 2026-12-27T14:27+00:00,12,KAYAK,Staff Data Platform Engineer,"Berlin, Berlin, Germany",,20,False,data quality,kafka;ci/cd;streaming,linkedin,https://www.linkedin.com/jobs/view/4474748111
 2026-12-27T14:27+00:00,0,ICEYE,"Forward Deployed AI Engineer, Germany",Berlin Metropolitan Area,,,False,,,linkedin,https://www.linkedin.com/jobs/view/4457317258
+2026-12-28T06:44+00:00,61,Pergolux,Senior Analytics Engineer - Marketing & Growth,Berlin | Global Team,,74,False,sql;dbt;looker;data model,,arbeitnow,https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915
+2026-12-28T06:44+00:00,42,PTA Group,Data Engineer (m/w/d) Data Platforms & AI,"Berlin, Berlin, Germany",88000,35,True,sql;databricks,rag;agent;mcp;kafka,linkedin,https://www.linkedin.com/jobs/view/4504753322
